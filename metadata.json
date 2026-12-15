@@ -1,0 +1,6 @@
+{
+  "name": "Noor Burger",
+  "description": "Noor Burger — mazali burgerlar, issiq pitsalar, hot doglar va salqin ichimliklarni tez va qulay buyurtma qilish ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
